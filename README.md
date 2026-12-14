@@ -1,62 +1,76 @@
-# Hi, I'm Innocent Okafor 👋
+# Innocent Okafor
 ### Technology & Development Consultant | AI & Automation | Cybersecurity | Digital Transformation
 
-I build practical digital solutions at the intersection of **artificial intelligence, cybersecurity, business technology, and sustainable development**. I am the Managing Director of **Interfig Resource Global Ltd**, working with organisations and teams to turn technology into useful, secure, and scalable outcomes.
+I help organisations turn technology into practical, secure and scalable solutions. My work brings together **artificial intelligence, cybersecurity, business technology and sustainable development**.
+
+I am the Managing Director of **Interfig Resource Global Ltd**, where I support technology adoption, digital transformation, capacity development and solutions that address real operational needs.
 
 [![GitHub](https://img.shields.io/badge/GitHub-BigBillions-181717?style=for-the-badge&logo=github)](https://github.com/BigBillions)
-[![Company](https://img.shields.io/badge/Interfig-Resource%20Global-0A66C2?style=for-the-badge)](https://interfigresourceglobal.com.ng)
+[![Website](https://img.shields.io/badge/Company-Interfig%20Resource%20Global-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://interfigresourceglobal.com.ng)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/okaforinnocent/)
 
 ---
 
-## About Me
+## Professional Overview
 
-- **AI & Automation:** AI assistants, task-focused agents, prompt engineering, evaluation, and workflow automation.
-- **Cybersecurity:** Security operations, risk assessment, security awareness, and threat and vulnerability assessment.
-- **Digital Transformation:** Practical technology adoption, cloud collaboration, and process improvement.
-- **Development & Capacity Building:** Training, youth development, institutional strengthening, and community-focused initiatives.
-- **Digital Media:** Content strategy, creative production, and digital communication.
+My experience spans technology consulting, security management, training and development, digital communications, and programme support. I am particularly interested in applying AI and automation to improve how organisations work while keeping security, responsible use and measurable outcomes in view.
 
-I combine consulting, implementation, training, and problem-solving, with a focus on solutions that work in real organisations and communities.
-
-## Areas of Focus
+## Core Areas
 
 | Area | Focus |
 |---|---|
-| Artificial Intelligence | Prompt engineering, AI agents, evaluation, workflow automation |
-| Cybersecurity | Security management, risk assessment, awareness, vulnerability assessment |
-| Software & IT | Python projects, digital tools, cloud services, technical problem-solving |
-| Digital Transformation | Process improvement, digital readiness, collaboration platforms |
-| Development | Capacity building, programme support, youth and community initiatives |
-| Digital Media | Content strategy, creative production, digital communications |
+| **AI & Automation** | AI assistants, task-focused agents, prompt engineering, AI evaluation and workflow automation |
+| **Cybersecurity & IT GRC** | Security management, risk assessment, threat and vulnerability assessment, security awareness and governance |
+| **Technology & Digital Transformation** | Python-based projects, cloud collaboration, digital readiness and process improvement |
+| **Development & Capacity Building** | Training, youth development, institutional strengthening and community-focused initiatives |
+| **Digital Media & Communications** | Content strategy, creative production and digital communication |
 
-## Projects in Development
+## Selected Projects
 
-- **Interfig AI Assistant** — an AI assistant concept for practical business and productivity support.
-- **Interfig AI Marketing Agent** — AI-supported content workflows and digital marketing operations.
-- **BizMate** — business communication and administrative workflow automation.
-- **Interfig CyberGuard AI** — a cybersecurity-focused assistant concept for responsible security work.
+The following are projects and product concepts I am developing through practical exploration and implementation:
 
-These projects are evolving; public repositories and documentation will be linked as they are ready.
+- **Interfig AI Assistant** — an AI assistant initiative focused on practical business and productivity support.
+- **Interfig AI Marketing Agent** — AI-supported content planning, approval workflows and digital marketing operations.
+- **BizMate** — a business communication and administrative workflow assistant concept.
+- **Interfig CyberGuard AI** — a cybersecurity-focused assistant concept for responsible security assessment and reporting.
+
+Some projects are works in progress. I will publish public repositories, technical documentation and demonstrations as they are ready. Private and client work is intentionally not exposed here.
 
 ## Tools & Technologies
+
+**Current hands-on areas:** Python projects, GitHub, Linux and Kali Linux, Nmap, Wireshark, AI tools, prompt engineering and workflow automation.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Cloud](https://img.shields.io/badge/Cloud_Technologies-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![AI](https://img.shields.io/badge/AI_%26_Automation-412991?style=flat-square&logo=openai&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-214478?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![AI & Automation](https://img.shields.io/badge/AI%20%26%20Automation-412991?style=flat-square)
 
-## Collaboration
+## What I Bring
 
-I welcome opportunities to collaborate with employers, founders, developers, researchers, development partners, and organisations working in AI, cybersecurity, digital transformation, and technology-enabled development.
+- A practical, problem-solving approach to technology and organisational needs.
+- Experience connecting security, operations, training and digital transformation.
+- A strong interest in responsible AI adoption and useful automation.
+- A development-oriented perspective shaped by youth, community and institutional capacity-building work.
+
+## Collaboration & Opportunities
+
+I welcome conversations with:
+
+- Employers and teams seeking AI, cybersecurity, IT GRC or digital transformation talent.
+- Founders and organisations exploring AI-enabled products and workflow automation.
+- Researchers, development partners and institutions working on technology for social impact.
+- Developers interested in responsible AI, automation and security projects.
 
 ## Connect
 
 - **GitHub:** [@BigBillions](https://github.com/BigBillions)
+- **LinkedIn:** [Innocent Okafor](https://www.linkedin.com/in/okaforinnocent/)
 - **Company:** [Interfig Resource Global Ltd](https://interfigresourceglobal.com.ng)
 - **Email:** globalinnocentokafor@gmail.com
 
 ---
 
-_Using technology thoughtfully. Building practical solutions. Creating measurable impact._
+*Building practical technology. Strengthening digital trust. Supporting sustainable development.*
