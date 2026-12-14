@@ -36,6 +36,8 @@ The following are projects and product concepts I am developing through practica
 
 Some projects are works in progress. I will publish public repositories, technical documentation and demonstrations as they are ready. Private and client work is intentionally not exposed here.
 
+**[Explore the public project portfolio →](PROJECT_PORTFOLIO.md)** — project summaries, intended use cases and collaboration information. Proprietary source code and sensitive implementation details remain private.
+
 ## Tools & Technologies
 
 **Current hands-on areas:** Python projects, GitHub, Linux and Kali Linux, Nmap, Wireshark, AI tools, prompt engineering and workflow automation.
