@@ -1,3 +1,5 @@
+![Okafor Innocent Okwudili — Technology & Development Consultant](Tech%20Consultant%20Portfolio%20Banner.png)
+
 # Innocent Okafor
 ### Technology & Development Consultant | AI & Automation | Cybersecurity | Digital Transformation
 
